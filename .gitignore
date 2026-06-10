@@ -1,0 +1,19 @@
+# Graphs and tables — regenerate locally with run_all.R
+outputs/
+
+# Participant-level / unpublished data — generate locally via data-raw/00_export_from_xlsx.py
+data/*.csv
+!data/metal_metadata.csv
+
+# Internal analysis notes — not for the public repo
+FINDINGS.md
+
+# Source workbooks
+*.xlsx
+*.xls
+
+# R / macOS cruft
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
